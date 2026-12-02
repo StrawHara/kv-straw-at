@@ -10,10 +10,17 @@
 		"cf-typegen": "wrangler types"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-pool-workers": "^0.7.5",
-		"@cloudflare/workers-types": "^4.20250327.0",
+		"@cloudflare/vitest-pool-workers": "^0.18.1",
+		"@cloudflare/workers-types": "^4.20260702.1",
 		"typescript": "^5.5.2",
-		"vitest": "~3.0.7",
-		"wrangler": "^4.6.0"
+		"vitest": "^4.1.12",
+		"wrangler": "^4.107.1"
+	},
+	"overrides": {
+		"miniflare": {
+			"sharp": "^0.35.5",
+			"undici": "^7.30.1",
+			"ws": "^8.23.0"
+		}
 	}
 }
